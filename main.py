@@ -214,5 +214,8 @@ def get_social_dominance(asset: str, days: int = 7) -> str:
     except Exception as e:
         return f"Error fetching social dominance for {asset}: {str(e)}"
 
-if __name__ == "__main__":
+def main():
     mcp.run()
+
+if __name__ == "__main__":
+    main()
